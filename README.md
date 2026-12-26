@@ -60,3 +60,7 @@ uv run scripts/build_demo.py         # rebuild the live page from that controlle
 - **World model error weights.** The official weights are set for a humanoid. Here they barely counted the pole: its 32-step error doubled to about 9° and one run in three never learned. The weights are now balanced for a cartpole.
 - **Left out:** the shared motion encoder, observation history, and choosing hard motions more often.
 - **Optimizer.** The paper lists Adam. The [official code](https://github.com/HybridRobotics/supermimic) uses Muon for the hidden layers. This repo follows the paper.
+
+## License
+
+[MIT](LICENSE)
