@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartpole, live</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: #ffffff; --ink: #191919; --muted: #666666; --line: #d0d0d0;
+    --pole: #257de0; --target: #f47230;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #191919; --ink: #efefef; --muted: #9c9c9c; --line: #4a4a4a;
+      --pole: #338ced; --target: #e76624;
+    }
+  }
+  body {
+    margin: 0 auto; padding: 24px 20px; max-width: 860px;
+    background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, sans-serif;
+  }
+  h1 { margin: 0; font-size: 22px; }
+  p { margin: 4px 0 16px; color: var(--muted); }
+  .heading { display: flex; justify-content: space-between; gap: 16px; }
+  .heading h2 { margin: 0; font-size: 16px; }
+  .heading span { color: var(--muted); font-variant-numeric: tabular-nums; }
+  canvas {
+    display: block; width: 100%; height: clamp(190px, 32vh, 300px); margin-bottom: 12px;
+    touch-action: none; cursor: ew-resize;
+  }
+  button {
+    padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: transparent; color: inherit; font: inherit; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<h1>Cartpole, live</h1>
+<p>Move the pointer over a track to lead the orange target. Push the pole with the buttons or the
+left and right arrow keys.</p>
+<div class="heading"><h2>Simulator</h2><span id="real-status"></span></div>
+<canvas id="real"></canvas>
+<div class="heading"><h2>Learned simulator</h2><span id="learned-status"></span></div>
+<canvas id="learned"></canvas>
+<button id="left">← Push left</button>
+<button id="right">Push right →</button>
+<script>
+{{SCRIPTS}}
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 import torch
 
-from supermimic_toy.replay_buffer import ReplayBuffer
+from supermimic_cartpole.replay_buffer import ReplayBuffer
 
 
 def test_windows_are_consecutive_and_stay_inside_one_episode():

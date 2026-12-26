@@ -5,8 +5,8 @@ from pathlib import Path
 
 import torch
 
-from supermimic_toy.config import Config
-from supermimic_toy.run_experiment import run_experiment
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.run_experiment import run_experiment
 
 
 def show(score: dict[str, float]) -> None:

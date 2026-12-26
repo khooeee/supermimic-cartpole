@@ -2,9 +2,9 @@
 
 import torch
 
-from supermimic_toy.cartpole_sim import CartpoleSim
-from supermimic_toy.evaluate import EVAL_SEED
-from supermimic_toy.tracking_task import TrackingTask
+from supermimic_cartpole.cartpole_sim import CartpoleSim
+from supermimic_cartpole.evaluate import EVAL_SEED
+from supermimic_cartpole.tracking_task import TrackingTask
 
 
 @torch.no_grad()

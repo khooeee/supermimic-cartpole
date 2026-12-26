@@ -1,7 +1,7 @@
 import torch
 
-from supermimic_toy.cartpole_sim import CartpoleSim
-from supermimic_toy.perfect_model import PerfectModel
+from supermimic_cartpole.cartpole_sim import CartpoleSim
+from supermimic_cartpole.perfect_model import PerfectModel
 
 
 def test_simulator_gives_no_gradients():

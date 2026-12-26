@@ -2,10 +2,10 @@
 
 import torch
 
-from supermimic_toy.config import Config
-from supermimic_toy.optimize_step import optimize_step
-from supermimic_toy.replay_buffer import ReplayBuffer
-from supermimic_toy.world_model import WorldModel
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.optimize_step import optimize_step
+from supermimic_cartpole.replay_buffer import ReplayBuffer
+from supermimic_cartpole.world_model import WorldModel
 
 
 class WorldModelLearner:

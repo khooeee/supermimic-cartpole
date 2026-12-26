@@ -1,4 +1,4 @@
-# SuperMimic toy
+# SuperMimic cartpole
 
 [SuperMimic](https://arxiv.org/abs/2610.28480) trains a humanoid robot's controller inside a learned copy of the simulator. This repo rebuilds that training method from the paper on a cartpole, small enough to train on a laptop in about a minute.
 
@@ -7,6 +7,8 @@ It tests whether the method works. It says nothing about the paper's humanoid re
 ![The same controller in the learned model and in the simulator](results/rollout.gif)
 
 *An episode with a fast-moving target, chosen from the 94% that stay up in both views.*
+
+To try it live, open `results/demo.html` in a browser. The controller runs in the page: lead the target with your pointer and push the pole.
 
 ## The idea
 
@@ -48,11 +50,12 @@ uv run scripts/animate.py            # redraw the animation from that controller
 uv run scripts/compare.py methods    # 9 runs on 8 cores, about 2 minutes
 uv run scripts/compare.py horizons   # 21 runs on 8 cores, about 3 minutes
 uv run scripts/plot.py               # redraw the charts
+uv run scripts/build_demo.py         # rebuild the live page from that controller
 ```
 
 ## What differs from the paper
 
-- **Smaller everything:** 256 simulators instead of 4,096, networks 128 wide instead of 2,048, and 300 updates instead of 320,000. `src/supermimic_toy/config.py` lists the paper's value next to each one.
+- **Smaller everything:** 256 simulators instead of 4,096, networks 128 wide instead of 2,048, and 300 updates instead of 320,000. `src/supermimic_cartpole/config.py` lists the paper's value next to each one.
 - **More learning per simulator step.** The paper sets this ratio to 0.4; here it is 4.
 - **World model error weights.** The official weights are set for a humanoid. Here they barely counted the pole: its 32-step error doubled to about 9° and one run in three never learned. The weights are now balanced for a cartpole.
 - **Left out:** the shared motion encoder, observation history, and choosing hard motions more often.

@@ -9,12 +9,12 @@ from pathlib import Path
 import torch
 from PIL import Image, ImageDraw, ImageFont
 
-from supermimic_toy.cartpole_sim import CartpoleSim
-from supermimic_toy.config import Config
-from supermimic_toy.perfect_model import PerfectModel
-from supermimic_toy.policy import Policy
-from supermimic_toy.tracking_task import TrackingTask
-from supermimic_toy.world_model import WorldModel
+from supermimic_cartpole.cartpole_sim import CartpoleSim
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.perfect_model import PerfectModel
+from supermimic_cartpole.policy import Policy
+from supermimic_cartpole.tracking_task import TrackingTask
+from supermimic_cartpole.world_model import WorldModel
 
 WIDTH, PANEL, SCALE = 720, 210, 2  # drawn at twice the size, then shrunk to smooth edges
 METRE = 210  # pixels

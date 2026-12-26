@@ -8,8 +8,8 @@ import json
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from supermimic_toy.config import Config
-from supermimic_toy.run_experiment import run_experiment
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.run_experiment import run_experiment
 
 SEEDS = (0, 1, 2)
 METHODS = {

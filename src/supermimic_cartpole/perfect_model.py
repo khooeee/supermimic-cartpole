@@ -2,7 +2,7 @@
 
 from torch import nn
 
-from supermimic_toy.cartpole_physics import cartpole_physics
+from supermimic_cartpole.cartpole_physics import cartpole_physics
 
 
 class PerfectModel(nn.Module):

@@ -3,8 +3,8 @@
 import torch
 from torch import nn
 
-from supermimic_toy.networks import Normalizer, build_mlp
-from supermimic_toy.tracking_task import TrackingTask
+from supermimic_cartpole.networks import Normalizer, build_mlp
+from supermimic_cartpole.tracking_task import TrackingTask
 
 
 class Critic(nn.Module):

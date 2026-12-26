@@ -3,8 +3,8 @@
 import torch
 from torch import nn
 
-from supermimic_toy.cartpole_physics import DT, SUBSTEPS
-from supermimic_toy.networks import Normalizer, build_mlp
+from supermimic_cartpole.cartpole_physics import DT, SUBSTEPS
+from supermimic_cartpole.networks import Normalizer, build_mlp
 
 
 class WorldModel(nn.Module):

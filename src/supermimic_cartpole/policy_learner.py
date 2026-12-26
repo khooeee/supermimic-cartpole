@@ -3,11 +3,11 @@
 import torch
 from torch import nn
 
-from supermimic_toy.config import Config
-from supermimic_toy.critic import Critic
-from supermimic_toy.optimize_step import optimize_step
-from supermimic_toy.policy import Policy
-from supermimic_toy.tracking_task import TrackingTask
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.critic import Critic
+from supermimic_cartpole.optimize_step import optimize_step
+from supermimic_cartpole.policy import Policy
+from supermimic_cartpole.tracking_task import TrackingTask
 
 
 class PolicyLearner:

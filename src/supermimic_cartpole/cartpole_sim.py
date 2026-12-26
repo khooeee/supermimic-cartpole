@@ -7,8 +7,8 @@ import math
 
 import torch
 
-from supermimic_toy.cartpole_physics import cartpole_physics
-from supermimic_toy.tracking_task import TrackingTask
+from supermimic_cartpole.cartpole_physics import cartpole_physics
+from supermimic_cartpole.tracking_task import TrackingTask
 
 
 class CartpoleSim:

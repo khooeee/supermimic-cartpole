@@ -4,11 +4,11 @@ import time
 
 import torch
 
-from supermimic_toy.config import Config
-from supermimic_toy.evaluate import evaluate
-from supermimic_toy.ppo_trainer import PpoTrainer
-from supermimic_toy.prediction_error import prediction_error
-from supermimic_toy.supermimic_trainer import SuperMimicTrainer
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.evaluate import evaluate
+from supermimic_cartpole.ppo_trainer import PpoTrainer
+from supermimic_cartpole.prediction_error import prediction_error
+from supermimic_cartpole.supermimic_trainer import SuperMimicTrainer
 
 EVALUATIONS = 20
 

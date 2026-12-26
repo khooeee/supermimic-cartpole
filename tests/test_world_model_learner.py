@@ -1,7 +1,7 @@
-from supermimic_toy.config import Config
-from supermimic_toy.perfect_model import PerfectModel
-from supermimic_toy.supermimic_trainer import SuperMimicTrainer
-from supermimic_toy.world_model_learner import WorldModelLearner
+from supermimic_cartpole.config import Config
+from supermimic_cartpole.perfect_model import PerfectModel
+from supermimic_cartpole.supermimic_trainer import SuperMimicTrainer
+from supermimic_cartpole.world_model_learner import WorldModelLearner
 
 
 def test_loss_falls_with_training():
